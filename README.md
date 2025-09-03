@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+![pidgeon](./assets/pidgeon.gif)
 <!--
 **stefano-azzolini-nf/stefano-azzolini-nf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
